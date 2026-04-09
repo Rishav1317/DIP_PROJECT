@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+opencv-python-headless
+ultralytics
+python-multipart
+websockets
+pydantic
+yt-dlp
+roboflow
+python-dotenv
+requests
