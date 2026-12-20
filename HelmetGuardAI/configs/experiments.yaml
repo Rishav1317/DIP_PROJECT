@@ -1,0 +1,30 @@
+﻿project_name: HelmetGuardAI
+seed: 42
+imgsz: 640
+epochs: 50
+batch: 16
+patience: 15
+workers: 2
+
+models:
+  - name: yolov10n
+    weights: yolov10n.pt
+  - name: yolo11n
+    weights: yolo11n.pt
+  - name: yolo26n
+    weights: yolo26n.pt
+
+baseline_aug:
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  fliplr: 0.5
+  mosaic: 1.0
+
+lighting_aug:
+  hsv_h: 0.02
+  hsv_s: 0.8
+  hsv_v: 0.6
+  fliplr: 0.5
+  mosaic: 1.0
+  offline_aug_copies: 1
